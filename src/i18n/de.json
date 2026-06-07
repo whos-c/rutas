@@ -1,0 +1,78 @@
+{
+  "app": {
+    "name": "Rutas",
+    "tagline": "Deine Motorrad-Abenteuer"
+  },
+  "nav": {
+    "map": "Strecke",
+    "routes": "Routen",
+    "passport": "Pässe",
+    "profile": "Profil"
+  },
+  "home": {
+    "title": "Rutas",
+    "subtitle": "Erfasse deine Motorradtouren und sammle Alpenpässe.",
+    "login": "Mit Google anmelden",
+    "loading": "Anmelden…"
+  },
+  "map": {
+    "title": "Strecke erfassen",
+    "hint": "Tippe auf die Karte um Wegpunkte zu setzen.",
+    "undo": "Rückgängig",
+    "clear": "Löschen",
+    "save": "Strecke speichern",
+    "saving": "Speichern…",
+    "detectingPasses": "Pässe werden erkannt…",
+    "pointCount": "{n} Punkt | {n} Punkte",
+    "distanceKm": "{km} km",
+    "formTitle": "Strecke benennen",
+    "routeName": "Name der Tour",
+    "routeNamePlaceholder": "z.B. Sustenpass–Grimsel",
+    "routeDate": "Datum",
+    "routeNotes": "Notizen (optional)",
+    "routeNotesPlaceholder": "Wetter, Erlebnisse, …",
+    "cancel": "Abbrechen",
+    "needPoints": "Bitte mindestens 2 Punkte setzen.",
+    "passesFound": "Pass erkannt: {name} | Pässe erkannt: {names}",
+    "noPasses": "Keine Pässe auf dieser Strecke erkannt.",
+    "saveError": "Fehler beim Speichern. Bitte nochmals versuchen."
+  },
+  "routes": {
+    "title": "Meine Routen",
+    "empty": "Noch keine Strecken erfasst.",
+    "emptyHint": "Tippe auf «Strecke», um deine erste Tour einzutragen.",
+    "passes": "kein Pass | {n} Pass | {n} Pässe",
+    "km": "{km} km",
+    "deleteConfirm": "Strecke wirklich löschen?",
+    "deleted": "Strecke gelöscht."
+  },
+  "routeDetail": {
+    "title": "Strecke",
+    "passes": "Befahrene Pässe",
+    "noPasses": "Keine Pässe erkannt.",
+    "delete": "Strecke löschen",
+    "back": "Zurück"
+  },
+  "passport": {
+    "title": "Pässe-Pass",
+    "subtitle": "{n} Pass gesammelt | {n} Pässe gesammelt",
+    "empty": "Noch keine Pässe gesammelt.",
+    "emptyHint": "Trage eine Strecke mit einem Pass ein, um ihn hier zu sehen.",
+    "times": "{n}× befahren",
+    "lastRidden": "Zuletzt: {date}",
+    "elevation": "{m} m ü.M."
+  },
+  "profile": {
+    "title": "Profil",
+    "stats": "Statistiken",
+    "totalRoutes": "Routen",
+    "totalPasses": "Pässe",
+    "totalKm": "Kilometer",
+    "logout": "Abmelden",
+    "logoutConfirm": "Wirklich abmelden?"
+  },
+  "errors": {
+    "generic": "Ein Fehler ist aufgetreten.",
+    "network": "Netzwerkfehler. Bitte Verbindung prüfen."
+  }
+}
